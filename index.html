@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Scatter Plot Projection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <h1>3D Scatter Plot Projection</h1>
+
+    <h1>3D Scatter Plot Projection</h1>
+
+    <div class="controls">
+
+        <label for="projection">Projection:</label>
+        <select id="projection">
+            <option>Orthographic</option>
+            <option>Perspective</option>
+        </select>
+
+        <br><br>
+
+        <label for="yaw">Yaw:</label>
+        <input type="range" id="yaw" min="0" max="360" value="0">
+
+        <br><br>
+
+        <label for="pitch">Pitch:</label>
+        <input type="range" id="pitch" min="0" max="360" value="0">
+
+        <br><br>
+
+        <label for="roll">Roll:</label>
+        <input type="range" id="roll" min="0" max="360" value="0">
+
+        <br><br>
+
+        <label>
+            <input type="checkbox" id="autoRotate" checked>
+            Auto Rotate
+        </label>
+
+    </div>
+
+    <br>
+    <br>
+
+
+    <canvas id="canvas" width="900" height="600"></canvas>
+
+    <script src="script.js"></script>
+
+<footer>
+    <div style="
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: linear-gradient(violet);
+        color: white;
+        padding: 12px 22px;
+        border-radius: 15px;
+        text-align: center;
+    ">
+        <h3 style="margin:0; font-size:20px;">Prem Kumar R</h3>
+        <p style="margin:5px 0 0; font-size:14px;">25MCA029</p>
+    </div>
+</footer>
+
+</body>
+
+</html>
